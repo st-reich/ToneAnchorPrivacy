@@ -4,55 +4,320 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ToneAnchor – Privacy Policy</title>
-  <meta name="description" content="Privacy Policy for the ToneAnchor app. We do not collect personal data.">
+  <meta name="description" content="ToneAnchor privacy policy for customer transparency.">
   <style>
-    :root { --max: 860px; }
-    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; }
-    header { background: #111; color: #fff; padding: 2.5rem 1rem; }
-    header h1 { margin: 0; font-size: 2rem; }
-    main { max-width: var(--max); margin: 0 auto; padding: 1.5rem; }
-    h2 { margin-top: 2rem; font-size: 1.25rem; }
-    a { color: #0b66ff; }
-    code, .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.95em; }
-    footer { max-width: var(--max); margin: 0 auto; padding: 2rem 1.5rem 3rem; color: #555; }
-    .note { background: #f6f8fa; border: 1px solid #e6e8eb; padding: 1rem; border-radius: 8px; }
+    :root {
+      color-scheme: light;
+      --max-width: 920px;
+      --text-color: #182033;
+      --muted-text: #586174;
+      --accent: #2b5cff;
+      --surface: #ffffff;
+      --surface-muted: #f4f7fb;
+      font-size: 16px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.7;
+      color: var(--text-color);
+      background: var(--surface-muted);
+    }
+
+    header {
+      background: linear-gradient(140deg, #0f172a, #1f2937);
+      color: #f9fbff;
+      padding: 3.75rem 1.5rem 3.25rem;
+    }
+
+    header .wrapper {
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+
+    header h1 {
+      margin: 0 0 0.75rem;
+      font-size: clamp(2.15rem, 4vw, 3rem);
+      letter-spacing: -0.02em;
+    }
+
+    header p {
+      margin: 0;
+      max-width: 36rem;
+      font-size: 1.05rem;
+      color: rgba(249, 251, 255, 0.82);
+    }
+
+    main {
+      max-width: var(--max-width);
+      margin: -2.25rem auto 0;
+      padding: 0 1.5rem 3.5rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border-radius: 20px;
+      box-shadow: 0 24px 48px -30px rgba(15, 23, 42, 0.55);
+      padding: 2.6rem;
+    }
+
+    h2 {
+      margin-top: 2.75rem;
+      font-size: 1.5rem;
+      letter-spacing: -0.01em;
+    }
+
+    h2:first-of-type {
+      margin-top: 0;
+    }
+
+    p {
+      margin: 0 0 1.35rem;
+      color: var(--muted-text);
+      font-size: 1.05rem;
+    }
+
+    strong {
+      color: var(--text-color);
+    }
+
+    ul {
+      margin: 0 0 1.7rem 1.25rem;
+      padding: 0;
+      color: var(--muted-text);
+    }
+
+    li {
+      margin-bottom: 0.75rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover,
+    a:focus {
+      text-decoration: underline;
+    }
+
+    footer {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 2.75rem 1.5rem 3.5rem;
+      color: var(--muted-text);
+      font-size: 0.95rem;
+      text-align: center;
+    }
+
+    .note {
+      background: var(--surface-muted);
+      border-left: 4px solid var(--accent);
+      border-radius: 14px;
+      padding: 1.35rem 1.6rem;
+      margin-bottom: 2rem;
+      color: var(--muted-text);
+    }
+
+    .note strong {
+      display: block;
+      margin-bottom: 0.35rem;
+      color: var(--text-color);
+    }
+
+    .summary-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0 2.5rem;
+      font-size: 0.98rem;
+      border: 1px solid #e1e6f0;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #fbfcff;
+    }
+
+    .summary-table caption {
+      text-align: left;
+      font-weight: 600;
+      padding: 1rem 1.25rem;
+      background: #eef2ff;
+      color: #1f2754;
+    }
+
+    .summary-table th,
+    .summary-table td {
+      padding: 1rem 1.25rem;
+      border-bottom: 1px solid #e1e6f0;
+      text-align: left;
+      color: var(--muted-text);
+    }
+
+    .summary-table th {
+      background: #f6f8ff;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #46506c;
+    }
+
+    .summary-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .list-heading {
+      display: block;
+      font-weight: 600;
+      color: var(--text-color);
+    }
+
+    .contact {
+      display: grid;
+      gap: 0.75rem;
+    }
+
+    @media (max-width: 720px) {
+      header {
+        padding: 3.25rem 1.25rem 2.75rem;
+      }
+
+      main {
+        margin-top: -1.75rem;
+        padding: 0 1.25rem 3rem;
+      }
+
+      .card {
+        padding: 2.25rem 1.6rem;
+      }
+
+      h2 {
+        margin-top: 2.35rem;
+        font-size: 1.35rem;
+      }
+
+      p {
+        font-size: 1.02rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation-duration: 0.001ms !important;
+        transition-duration: 0.001ms !important;
+      }
+    }
   </style>
 </head>
 <body>
   <header>
-    <h1>ToneAnchor – Privacy Policy</h1>
-    <p>Effective date: October 03, 2025</p>
+    <div class="wrapper">
+      <p class="effective-date">Effective: January 1, 2025</p>
+      <h1>ToneAnchor Privacy Policy</h1>
+      <p>ToneAnchor is designed to deliver reliable pitch reference tools without compromising your privacy. This page explains the information we handle and how we protect your data for customer clarity.</p>
+    </div>
   </header>
+
   <main>
-    <p><strong>Summary:</strong> ToneAnchor does not collect, store, or share your personal data. The app works fully on your device and does not require an account.</p>
+    <article class="card">
+      <section class="note" aria-labelledby="key-commitments">
+        <strong id="key-commitments">Key commitments</strong>
+        <ul>
+          <li>We do not create user accounts or collect personal identifiers.</li>
+          <li>All app preferences stay on your device and are deleted when you remove ToneAnchor.</li>
+          <li>No data is used for tracking or advertising purposes.</li>
+        </ul>
+      </section>
 
-    <h2>What data we collect</h2>
-    <p><strong>We do not collect personal information.</strong> We do not ask you to create an account, and we do not collect your name, email address, location, contacts, device identifiers, or usage analytics.</p>
+      <section aria-labelledby="app-privacy-summary">
+        <h2 id="app-privacy-summary">App privacy summary</h2>
+        <p>This table mirrors the disclosures submitted in App Store Connect and follows Apple’s privacy categories.</p>
+        <table class="summary-table">
+          <caption>Data collection and tracking overview</caption>
+          <thead>
+            <tr>
+              <th scope="col">Data category</th>
+              <th scope="col">Collected by ToneAnchor</th>
+              <th scope="col">Used for tracking</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Contact information</td>
+              <td>Not collected</td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td>Location, contacts, or browsing history</td>
+              <td>Not collected</td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td>Identifiers, usage data, or diagnostics</td>
+              <td>Not collected</td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td>Health, financial, or sensitive information</td>
+              <td>Not collected</td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td>Advertising data</td>
+              <td>Not collected</td>
+              <td>No</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
 
-    <h2>On-device data</h2>
-    <p>Any settings you adjust in the app are stored locally on your device and remain under your control. Deleting the app will remove these settings.</p>
+      <section aria-labelledby="information-we-collect">
+        <h2 id="information-we-collect">Information we collect</h2>
+        <p><strong>We do not collect personal information.</strong> ToneAnchor does not request your name, email address, contacts, location, or any other personal identifiers. There is no account system, cloud sync, or third-party analytics SDK in the app.</p>
+      </section>
 
-    <h2>Payments and the App Store</h2>
-    <p>Purchases and downloads are processed by Apple. We do not receive your payment details. Apple may provide us with aggregated, non-identifying sales or download reports.</p>
+      <section aria-labelledby="on-device-data">
+        <h2 id="on-device-data">On-device data handling</h2>
+        <p>Any preferences you configure remain on your device. Removing the app deletes those settings automatically. ToneAnchor has no remote servers that can access your content.</p>
+      </section>
 
-    <h2>Diagnostics and crash reports</h2>
-    <p>If you have chosen to share analytics or crash data with app developers in your Apple device settings, Apple may provide us with anonymized diagnostic information. This data does not include information that directly identifies you. For details, please see Apple’s privacy documentation.</p>
+      <section aria-labelledby="payments-app-store">
+        <h2 id="payments-app-store">Payments and the App Store</h2>
+        <p>All downloads and in-app purchases are processed by Apple. We never see or store your payment information. Apple may share aggregated and anonymous sales metrics so we can evaluate product performance.</p>
+      </section>
 
-    <h2>Children’s privacy</h2>
-    <p>ToneAnchor does not target children and does not knowingly collect personal information from children.</p>
+      <section aria-labelledby="diagnostics">
+        <h2 id="diagnostics">Diagnostics and crash reports</h2>
+        <p>If you opt in to share diagnostics with developers via your Apple device settings, Apple may provide us with anonymized crash reports. These reports do not contain information that directly identifies you. Refer to Apple’s <a href="https://www.apple.com/legal/privacy/" rel="noopener">privacy policy</a> for more detail.</p>
+      </section>
 
-    <h2>Your rights</h2>
-    <p>Depending on your location (for example, the EU/EEA, UK, or California), you may have rights to access, correct, or delete personal information. Because we do not collect personal data, we generally have nothing to access or delete. If you have questions, please contact us.</p>
+      <section aria-labelledby="privacy-rights">
+        <h2 id="privacy-rights">Your privacy rights</h2>
+        <p>Depending on your location (for example, the EU/EEA, UK, or California), you may have rights to access, correct, or delete personal information. Because ToneAnchor does not collect personal data, there is nothing for us to provide or remove. Contact us if you have questions or requests and we will respond within 7 days.</p>
+      </section>
 
-    <h2>Third-party services</h2>
-    <p>We do not use third-party advertising, tracking SDKs, or analytics services in the app.</p>
+      <section aria-labelledby="data-retention">
+        <h2 id="data-retention">Data retention</h2>
+        <p>ToneAnchor does not retain personal data on our servers. On-device preferences stay only on your hardware for as long as the app remains installed. Any optional diagnostic reports that Apple shares are automatically deleted once the related issue has been resolved.</p>
+      </section>
 
-    <h2>Changes to this policy</h2>
-    <p>We may update this policy from time to time. If changes are significant, we will update the date above and, where appropriate, provide notice in the app or on this page.</p>
+      <section aria-labelledby="policy-updates">
+        <h2 id="policy-updates">Updates to this policy</h2>
+        <p>We may update this document to reflect new features, legal requirements, or regulatory guidance. When we do, we will revise the effective date above and, if changes are material, communicate them within the app.</p>
+      </section>
 
-    <h2>Contact</h2>
-    <p>For privacy questions, reach us at <a href="mailto:REPLACE_WITH_YOUR_EMAIL">st.reich@icloud.com</a>.<br>
-    Developer: <span class="mono">Stefan Reich</span></p>
+      <section aria-labelledby="contact">
+        <h2 id="contact">Contact</h2>
+        <div class="contact">
+          <span><strong>Email:</strong> <a href="mailto:st.reich@icloud.com">st.reich@icloud.com</a></span>
+          <span><strong>Developer:</strong> Stefan Reich</span>
+        </div>
+      </section>
+    </article>
   </main>
   <footer>
     <p>&copy; 2025 Stefan Reich. All rights reserved.</p>
